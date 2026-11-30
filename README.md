@@ -6,17 +6,23 @@ Olá! Eu sou o Danilo 👋
 
 💻 Tecnologias e conhecimentos
 
-Conhecimentos básicos:
 
-- HTML5
-- CSS3
+<h3>💻 Tecnologias</h3>
 
-Em aprendizado:
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+</p>
 
-- JavaScript
-- PHP
-- Python
-- Git e GitHub
+<h3>📚 Em aprendizado</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+</p>
+
 
 🚀 Sempre buscando aprender, desenvolver projetos e evoluir na área de programação.
 
