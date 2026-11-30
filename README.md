@@ -1,16 +1,35 @@
-## Hi there 👋
+Olá! Eu sou o Danilo 👋
 
-<!--
-**dafonte-dev/dafonte-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Estudante de Ciência da Computação na UNICID.
 
-Here are some ideas to get you started:
+🚀 Em busca de uma oportunidade de estágio em Desenvolvimento de Software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📚 Atualmente estudando
+
+- HTML5
+- CSS3
+- JavaScript
+- Git e GitHub
+
+🎯 Objetivo
+
+Desenvolver minhas habilidades em programação, participar de projetos reais e evoluir profissionalmente na área de tecnologia.
+
+📂 Projetos
+
+Confira meus repositórios para acompanhar meus estudos e projetos.
+
+📫 Contato
+
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/danilo-dafonte-lima-77238431b/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Perfil-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/dafonte-dev" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Meus%20Projetos-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:danilo.daf.lima10@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contato-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
