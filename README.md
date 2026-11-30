@@ -4,12 +4,21 @@ Olá! Eu sou o Danilo 👋
 
 🚀 Em busca de uma oportunidade de estágio em Desenvolvimento de Software.
 
-📚 Atualmente estudando
+💻 Tecnologias e conhecimentos
+
+Conhecimentos básicos:
 
 - HTML5
 - CSS3
+
+Em aprendizado:
+
 - JavaScript
+- PHP
+- Python
 - Git e GitHub
+
+🚀 Sempre buscando aprender, desenvolver projetos e evoluir na área de programação.
 
 🎯 Objetivo
 
